@@ -2,10 +2,9 @@
 
 Explicación de Clases:
 * Cuenta (Aggregate Root): 
-
-   Representa al usuario del sistema. Es raíz de agregado porque agrupa y gobierna entidades relacionadas (como Configuración, Listas de seguimiento 
-   y Calificaciones).
-   Contiene datos esenciales: usuario, contraseña, rol, nombre, apellido, correo, etc.
+Representa al usuario del sistema. Es raíz de agregado porque agrupa y gobierna entidades relacionadas (como Configuración, Listas de seguimiento 
+y Calificaciones).
+Contiene datos esenciales: usuario, contraseña, rol, nombre, apellido, correo, etc.
 
 Configuración (Entity)
 Define preferencias del usuario respecto a notificaciones. Es Entity porque tiene identidad propia (id) y puede cambiar sin perder esa identidad.
