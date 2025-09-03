@@ -1,7 +1,8 @@
 <img width="1925" height="600" alt="Class Diagram0" src="https://github.com/user-attachments/assets/6e83fc9b-0204-4907-a947-18e3e2858ca1" />
 
 Explicación de Clases:
-* Cuenta (Aggregate Root)
+* Cuenta (Aggregate Root): 
+
    Representa al usuario del sistema. Es raíz de agregado porque agrupa y gobierna entidades relacionadas (como Configuración, Listas de seguimiento 
    y Calificaciones).
    Contiene datos esenciales: usuario, contraseña, rol, nombre, apellido, correo, etc.
